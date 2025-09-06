@@ -1,0 +1,56 @@
+{
+  "name": "mssql-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for SQL Server integration",
+  "main": "dist/server.js",
+  "author": "val-mzn",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sql-server",
+    "mssql",
+    "database",
+    "claude",
+    "ai"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com//val-mzn/mssql-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com//val-mzn/mssql-mcp/issues"
+  },
+  "homepage": "https://github.com//val-mzn/mssql-mcp#readme",
+  "bin": {
+    "mssql-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "npx tsc",
+    "start": "node dist/server.js",
+    "dev": "npx tsc --watch",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node dist/server.js --help"
+  },
+  "devDependencies": {
+    "@types/mssql": "^9.1.7",
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "dotenv": "^17.2.1",
+    "mssql": "^11.0.1",
+    "zod": "^3.25.76"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
